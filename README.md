@@ -301,7 +301,7 @@ npm test
 Test output:
 
 ```
- RUN  v3.2.7 B:/workgit/mqttpulse
+ RUN  v3.2.7 /workspace/mqttpulse
 
  ✓ tests/wildcard.test.ts (6 tests)
  ✓ tests/trie.test.ts (5 tests)

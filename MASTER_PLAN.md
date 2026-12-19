@@ -163,7 +163,7 @@ mqttpulse/
 You are implementing **MQTTPulse**, a high-speed MQTT 5.0 & 3.1.1 broker observability studio, topic tree visualizer, and IoT device simulator in Node.js 22 + TypeScript + React 19.
 
 ### Execution Plan:
-1. Initialize the project in `B:\workgit\mqttpulse` with root `package.json` and TypeScript configuration.
+1. Initialize the project at the repository root with root `package.json` and TypeScript configuration.
 2. Implement `src/core/trie.ts` and `wildcard.ts` for real-time topic namespace indexing with rolling message rate calculations and wildcard matching (`+`, `#`).
 3. Implement `src/core/client.ts` supporting MQTT 5.0 and 3.1.1 over TCP, TLS, and WebSockets.
 4. Implement payload decoders in `src/decoders/` for JSON, CBOR, MessagePack, Protobuf, and Hex dumps.
